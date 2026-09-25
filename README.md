@@ -1,6 +1,6 @@
 ## Hi there, I'm Léonel! 🧙🏽‍♂️👋
 
-**Mathematical Engineer & Data Scientist**
+**Mathematical Engineer &  Aspiring AI Researcher**
 
 I am driven by the mission of bridging the gap between rigorous mathematical research and practical AI deployment. I thrive at the intersection of abstract analysis and high-performance engineering! 🚀
 
