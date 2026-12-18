@@ -1,22 +1,14 @@
-## Hi there, I'm Léonel! 🧙🏽‍♂️👋
+## Hi, I'm Léonel 🧙🏽‍♂️
 
-**Mathematical Engineer &  Aspiring AI Researcher**
+Mathematical engineer from Benin, with a background in statistics and stochastic modeling.
+I'm interested in the foundations of machine learning and in the questions that sit between
+mathematics and artificial intelligence.
 
-I am driven by the mission of bridging the gap between rigorous mathematical research and practical AI deployment. I thrive at the intersection of abstract analysis and high-performance engineering! 🚀
+**What I'm curious about**
 
-### 👨🏽‍💻 About Me
+Learning models for tabular data and their interpretability; representation learning,
+world models, and how learning relates to reasoning and cognition. I like studying methods
+in depth: deriving them, implementing them, and testing where they break. I'd like to
+pursue these questions in research-oriented graduate studies.
 
-- 🔭 **I’m currently working on:** Transforming complex theoretical ideas into robust AI prototypes.
-- 🌱 **I’m currently diving deeper into:** Advanced concepts in **Large Language Models (LLMs)** and **Computer Vision**.
-- 🧠 **My background:** Stochastic modeling and statistics.
-- 🎯 **My goal:** Taking mathematical insights and turning them into experimental solutions that solve real-world problems.
-- 💬 **Ask me about:** Machine Learning, Stochastic Modeling, Statistics, and the theoretical foundations of AI.
-- 📫 **How to reach me:** Check out my [Portfolio](https://vleonel-junior.github.io/) or reach out on [LinkedIn](https://www.linkedin.com/in/leonel-vodounou).
-- ⚡ **Fun fact:** I believe the best AI models are built exactly where pure math meets high-performance engineering! 🔢💻
-
-### 🛠️ Core Focus & Technologies
-
-- **Domains:** Machine Learning, Deep Learning, Computer Vision, LLMs, Applied Mathematics.
-- **Mission:** Making AI more robust, interpretable, and understandable from a theoretical standpoint.
----
-⭐️ *From abstract analysis to real-world AI deployment.*
+[Portfolio & blog](https://vleonel-junior.github.io) · [LinkedIn](https://www.linkedin.com/in/leonel-vodounou)
